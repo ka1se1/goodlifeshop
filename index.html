@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>留守番中のごはんと水、これ1台で。｜自動給水＆給餌セットレビュー</title>
+    <meta name="description" content="楽天1位の自動給水＆給餌セットを正直レビュー。電源不要・丸洗いOK・2,500円台で買えるコスパ最強のお留守番アイテム。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Zen Kaku Gothic New', -apple-system, sans-serif;
+            background: #FFF6EC;
+            color: #2A1F18;
+            line-height: 1.75;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .display {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            letter-spacing: -0.01em;
+            line-height: 1.4;
+        }
+
+        .serif {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* === DISCLOSURE BAR === */
+        .disclosure {
+            background: #2A1F18;
+            color: #FFE8D0;
+            font-size: 11px;
+            text-align: center;
+            padding: 6px 12px;
+            letter-spacing: 0.02em;
+        }
+
+        /* === HERO === */
+        .hero {
+            background:
+                radial-gradient(ellipse at top right, #FFD9A8 0%, transparent 60%),
+                radial-gradient(ellipse at bottom left, #FFCDB9 0%, transparent 55%),
+                #FFF0DC;
+            padding: 32px 0 48px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 60px;
+            right: -40px;
+            width: 180px;
+            height: 180px;
+            background: #FF7A45;
+            opacity: 0.08;
+            border-radius: 50%;
+            filter: blur(8px);
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: #2A1F18;
+            color: #FFD9A8;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 100px;
+            margin-bottom: 18px;
+            letter-spacing: 0.05em;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 6.5vw, 42px);
+            margin-bottom: 16px;
+            color: #1F1410;
+        }
+
+        .hero h1 .accent {
+            background: linear-gradient(transparent 65%, #FFCC4D 65%);
+            padding: 0 4px;
+        }
+
+        .hero-sub {
+            font-size: 16px;
+            color: #5A4434;
+            margin-bottom: 28px;
+            font-weight: 500;
+        }
+
+        .hero-card {
+            background: white;
+            border-radius: 24px;
+            padding: 24px;
+            box-shadow: 0 12px 40px rgba(255, 122, 69, 0.15);
+            position: relative;
+            border: 2px solid #FFE8D0;
+        }
+
+        .hero-card::after {
+            content: '楽天1位';
+            position: absolute;
+            top: -14px;
+            right: 24px;
+            background: #E63946;
+            color: white;
+            font-size: 12px;
+            font-weight: 900;
+            padding: 6px 14px;
+            border-radius: 100px;
+            letter-spacing: 0.05em;
+            box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
+        }
+
+        .product-image {
+            width: 100%;
+            max-width: 280px;
+            margin: 0 auto 20px;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #FFF6EC;
+        }
+
+        .product-name {
+            font-size: 14px;
+            color: #5A4434;
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+
+        .price-row {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .price-old {
+            font-size: 16px;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .price-new {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-size: 36px;
+            font-weight: 900;
+            color: #E63946;
+            line-height: 1;
+        }
+
+        .price-yen {
+            font-size: 18px;
+        }
+
+        .price-note {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 16px;
+        }
+
+        .price-badge {
+            display: inline-block;
+            background: #FFE8D0;
+            color: #C4500F;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 14px;
+        }
+
+        /* === CTA BUTTON === */
+        .cta {
+            display: block;
+            width: 100%;
+            background: linear-gradient(135deg, #FF7A45 0%, #E63946 100%);
+            color: white !important;
+            text-align: center;
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            font-size: 17px;
+            padding: 18px 20px;
+            border-radius: 14px;
+            box-shadow: 0 8px 20px rgba(230, 57, 70, 0.35);
+            transition: transform 0.2s, box-shadow 0.2s;
+            position: relative;
+        }
+
+        .cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(230, 57, 70, 0.45);
+        }
+
+        .cta::after {
+            content: '→';
+            margin-left: 8px;
+            font-size: 18px;
+        }
+
+        .cta-mini {
+            font-size: 11px;
+            font-weight: 500;
+            display: block;
+            opacity: 0.9;
+            margin-top: 2px;
+        }
+
+        /* === SECTIONS === */
+        section {
+            padding: 56px 0;
+        }
+
+        .section-tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            color: #C4500F;
+            letter-spacing: 0.15em;
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-size: clamp(22px, 5vw, 30px);
+            margin-bottom: 28px;
+            color: #1F1410;
+        }
+
+        .section-title .accent {
+            color: #E63946;
+        }
+
+        /* === PROBLEM === */
+        .problem-list {
+            display: grid;
+            gap: 14px;
+        }
+
+        .problem-item {
+            background: white;
+            border-radius: 16px;
+            padding: 18px 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            border: 1px solid #F4E2CB;
+            position: relative;
+        }
+
+        .problem-icon {
+            width: 44px;
+            height: 44px;
+            background: #FFE8D0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 22px;
+        }
+
+        .problem-text {
+            font-size: 15px;
+            font-weight: 500;
+            color: #2A1F18;
+        }
+
+        /* === BRIDGE === */
+        .bridge {
+            background: #2A1F18;
+            color: #FFE8D0;
+            text-align: center;
+            padding: 48px 20px;
+            margin: 32px 0 0;
+            border-radius: 24px;
+            position: relative;
+        }
+
+        .bridge-arrow {
+            position: absolute;
+            top: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 16px solid transparent;
+            border-right: 16px solid transparent;
+            border-bottom: 16px solid #2A1F18;
+        }
+
+        .bridge h3 {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            font-size: clamp(20px, 4.5vw, 26px);
+            margin-bottom: 8px;
+            color: #FFCC4D;
+        }
+
+        .bridge p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* === FEATURES === */
+        .features {
+            display: grid;
+            gap: 18px;
+            margin-top: 8px;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 20px;
+            padding: 24px;
+            border: 1px solid #F4E2CB;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-num {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            font-size: 64px;
+            color: #FFCDB9;
+            line-height: 1;
+            position: absolute;
+            top: 12px;
+            right: 16px;
+            opacity: 0.6;
+        }
+
+        .feature-label {
+            display: inline-block;
+            background: #FFE8D0;
+            color: #C4500F;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            letter-spacing: 0.05em;
+        }
+
+        .feature-title {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            font-size: 19px;
+            margin-bottom: 8px;
+            color: #1F1410;
+            position: relative;
+            z-index: 2;
+        }
+
+        .feature-desc {
+            font-size: 14px;
+            color: #5A4434;
+            line-height: 1.7;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* === HONEST === */
+        .honest-box {
+            background: #FFF0DC;
+            border-radius: 20px;
+            padding: 28px 24px;
+            border-left: 5px solid #FF7A45;
+        }
+
+        .honest-box h3 {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            font-size: 18px;
+            margin-bottom: 14px;
+            color: #1F1410;
+        }
+
+        .honest-list {
+            list-style: none;
+        }
+
+        .honest-list li {
+            font-size: 14px;
+            padding: 8px 0;
+            padding-left: 24px;
+            position: relative;
+            color: #2A1F18;
+        }
+
+        .honest-list li::before {
+            content: '!';
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 18px;
+            height: 18px;
+            background: #FF7A45;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 900;
+        }
+
+        /* === PRICE BIG === */
+        .price-cta {
+            background: linear-gradient(135deg, #2A1F18 0%, #4A2F1F 100%);
+            border-radius: 24px;
+            padding: 36px 24px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .price-cta::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background: #FFCC4D;
+            opacity: 0.15;
+            border-radius: 50%;
+        }
+
+        .price-cta-tag {
+            display: inline-block;
+            background: #FFCC4D;
+            color: #2A1F18;
+            font-size: 12px;
+            font-weight: 900;
+            padding: 6px 14px;
+            border-radius: 100px;
+            margin-bottom: 16px;
+        }
+
+        .price-cta-title {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            font-size: 22px;
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+
+        .price-cta-num {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            font-size: 56px;
+            color: #FFCC4D;
+            line-height: 1;
+            margin: 8px 0;
+        }
+
+        .price-cta-num small {
+            font-size: 24px;
+        }
+
+        .price-cta-strike {
+            font-size: 14px;
+            opacity: 0.7;
+            text-decoration: line-through;
+            margin-bottom: 4px;
+        }
+
+        .price-cta-save {
+            display: inline-block;
+            background: #E63946;
+            color: white;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 6px;
+            margin: 14px 0 22px;
+        }
+
+        .price-cta .cta {
+            background: #FFCC4D;
+            color: #2A1F18 !important;
+            box-shadow: 0 8px 24px rgba(255, 204, 77, 0.4);
+        }
+
+        /* === RELATED === */
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        .related-card {
+            background: white;
+            border-radius: 14px;
+            padding: 18px 14px;
+            text-align: center;
+            border: 1px solid #F4E2CB;
+        }
+
+        .related-icon {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .related-title {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 4px;
+            color: #1F1410;
+        }
+
+        .related-desc {
+            font-size: 11px;
+            color: #6B5D52;
+            line-height: 1.5;
+        }
+
+        /* === FOOTER === */
+        footer {
+            background: #2A1F18;
+            color: #B8A89A;
+            padding: 32px 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        /* === STICKY MOBILE BAR === */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 12px 16px;
+            border-top: 1px solid #F4E2CB;
+            box-shadow: 0 -4px 20px rgba(42, 31, 24, 0.08);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .sticky-cta-info {
+            flex-shrink: 0;
+        }
+
+        .sticky-cta-price {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-weight: 900;
+            font-size: 18px;
+            color: #E63946;
+            line-height: 1;
+        }
+
+        .sticky-cta-label {
+            font-size: 10px;
+            color: #888;
+        }
+
+        .sticky-cta .cta {
+            flex: 1;
+            padding: 14px 16px;
+            font-size: 14px;
+        }
+
+        body {
+            padding-bottom: 80px;
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 24px 0 36px;
+            }
+
+            section {
+                padding: 44px 0;
+            }
+        }
+
+        /* Subtle entrance */
+        .fade-in {
+            animation: fadeIn 0.8s ease-out both;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="disclosure">本ページにはアフィリエイト広告が含まれています</div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <span class="hero-tag fade-in">お留守番中のペットのために</span>
+            <h1 class="display fade-in">
+                帰ってきたら、<br>
+                水もごはんも<br>
+                <span class="accent">空っぽ問題。</span>
+            </h1>
+            <p class="hero-sub fade-in">
+                電源不要・たった2,500円台で解決する、<br>
+                シンプルすぎる相棒を見つけました。
+            </p>
+
+            <div class="hero-card fade-in">
+                <div class="product-image">
+                    <a href="https://hb.afl.rakuten.co.jp/ichiba/533e3d59.d1ed4228.533e3d5a.4610a87f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftougen0821%2F10000011%2F&link_type=picttext"
+                        target="_blank" rel="nofollow sponsored noopener">
+                        <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/tougen0821/cabinet/10449855/imgrc0102135729.jpg"
+                            alt="自動給水器・自動給餌器セット">
+                    </a>
+                </div>
+                <p class="product-name">自動給水器 自動給餌器 セット<br>ペットボトル取り付け式・取り外し可能</p>
+                <span class="price-badge">お買い物マラソン限定 15%OFF</span>
+                <div class="price-row">
+                    <span class="price-old">¥2,980</span>
+                    <span class="price-new">¥2,530<span class="price-yen">〜</span></span>
+                </div>
+                <p class="price-note">※2026/4/27時点・税込／在庫・価格は変動します</p>
+                <a href="https://hb.afl.rakuten.co.jp/ichiba/533e3d59.d1ed4228.533e3d5a.4610a87f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftougen0821%2F10000011%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext"
+                    target="_blank" rel="nofollow sponsored noopener" class="cta">
+                    楽天市場で詳細を見る
+                    <span class="cta-mini">セール中・在庫があるうちに</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section>
+        <div class="container">
+            <span class="section-tag">SUCH PROBLEM</span>
+            <h2 class="section-title display">こんなこと、<br>ありませんか？</h2>
+            <div class="problem-list">
+                <div class="problem-item">
+                    <div class="problem-icon">💧</div>
+                    <p class="problem-text">朝入れた水が、夕方にはホコリだらけ・ぬるま湯</p>
+                </div>
+                <div class="problem-item">
+                    <div class="problem-icon">🍚</div>
+                    <p class="problem-text">ごはんを一気食いして、夜にはお皿が空っぽ</p>
+                </div>
+                <div class="problem-item">
+                    <div class="problem-icon">⏰</div>
+                    <p class="problem-text">残業や急な外出で「うちの子大丈夫かな」がストレス</p>
+                </div>
+                <div class="problem-item">
+                    <div class="problem-icon">⚡</div>
+                    <p class="problem-text">電動式は高い・電源コードが心配・故障も不安</p>
+                </div>
+            </div>
+
+            <div class="bridge">
+                <div class="bridge-arrow"></div>
+                <h3>その全部、<br>2,000円台で消えます。</h3>
+                <p>大げさじゃなく、本当にシンプルな仕組みで。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section style="background: #FFF0DC;">
+        <div class="container">
+            <span class="section-tag">4 REASONS</span>
+            <h2 class="section-title display">選ばれる<span class="accent">4つ</span>の理由</h2>
+            <div class="features">
+
+                <div class="feature-card">
+                    <div class="feature-num">01</div>
+                    <span class="feature-label">電源不要</span>
+                    <h3 class="feature-title">ペットボトルを<br>挿すだけ。</h3>
+                    <p class="feature-desc">
+                        重力と気圧を使った昔ながらの仕組み。電源も電池もいらないから、コードをかじる心配ゼロ・停電しても普通に使える。500mlでも2Lでも、外出時間に合わせて選べます。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-num">02</div>
+                    <span class="feature-label">早食い防止</span>
+                    <h3 class="feature-title">食べた分だけ<br>少しずつ補充。</h3>
+                    <p class="feature-desc">バーッと一気に出るんじゃなくて、減った分が静かに落ちてくる構造。出されただけ食べちゃう子のペース配分にもちょうどいい。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-num">03</div>
+                    <span class="feature-label">毎日清潔</span>
+                    <h3 class="feature-title">取り外して<br>丸洗いOK。</h3>
+                    <p class="feature-desc">水まわりはぬめりや雑菌が気になるところ。ボウル部分は外して洗えるから、毎日リセットできる安心感。ペットボトルは使い捨てで衛生的。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-num">04</div>
+                    <span class="feature-label">どこでも置ける</span>
+                    <h3 class="feature-title">主張しない、<br>コンパクト設計。</h3>
+                    <p class="feature-desc">ペット用品ってリビングに置くと意外とゴツい。これは色も形もシンプルで、空間になじむサイズ感。模様替えしても浮きません。</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HONEST -->
+    <section>
+        <div class="container">
+            <span class="section-tag">HONEST REVIEW</span>
+            <h2 class="section-title display">正直に書く、<br>気になるところ。</h2>
+            <div class="honest-box">
+                <h3>買う前に知っておきたい3つのこと</h3>
+                <ul class="honest-list">
+                    <li>1泊以上の長期不在には向かない（数時間〜1日が目安）</li>
+                    <li>多頭飼いだと小さめ。2匹以上ならボウル2セット推奨</li>
+                    <li>タイマー機能はナシ。時間指定したい人は電動式を</li>
+                </ul>
+            </div>
+            <p style="margin-top: 20px; font-size: 14px; color: #5A4434; line-height: 1.8;">
+                逆に、「短時間〜半日の留守番をカバーしたい」「まずは安く試したい」という人にはハマるはず。価格を考えると満足度はかなり高い印象です。
+            </p>
+        </div>
+    </section>
+
+    <!-- PRICE CTA -->
+    <section>
+        <div class="container">
+            <div class="price-cta">
+                <span class="price-cta-tag">マラソン限定セール中</span>
+                <h2 class="price-cta-title">迷ってるなら、<br>セール価格のうちに。</h2>
+                <p class="price-cta-strike">通常 ¥2,980</p>
+                <p class="price-cta-num">¥2,530<small>〜</small></p>
+                <span class="price-cta-save">15%OFF・税込</span>
+                <a href="https://hb.afl.rakuten.co.jp/ichiba/533e3d59.d1ed4228.533e3d5a.4610a87f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftougen0821%2F10000011%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext"
+                    target="_blank" rel="nofollow sponsored noopener" class="cta">
+                    楽天市場でチェックする
+                    <span class="cta-mini">タップで商品ページへ</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- RELATED -->
+    <section>
+        <div class="container">
+            <span class="section-tag">OTHER OPTIONS</span>
+            <h2 class="section-title display">他の選択肢も、<br>知っておきたい人へ。</h2>
+            <p style="font-size: 14px; color: #5A4434; margin-bottom: 20px;">
+                生活スタイルに合わせて、こういう選び方もアリ。
+            </p>
+            <div class="related-grid">
+                <a href="https://search.rakuten.co.jp/search/mall/%E8%87%AA%E5%8B%95%E7%B5%A6%E9%A4%8C%E5%99%A8+%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC/"
+                    target="_blank" rel="nofollow sponsored noopener" class="related-card">
+                    <div class="related-icon">⏱️</div>
+                    <p class="related-title">電動・タイマー式</p>
+                    <p class="related-desc">時間指定で給餌したい人向け</p>
+                </a>
+                <a href="https://search.rakuten.co.jp/search/mall/%E8%87%AA%E5%8B%95%E7%B5%A6%E6%B0%B4%E5%99%A8+%E5%BE%AA%E7%92%B0%E5%BC%8F/"
+                    target="_blank" rel="nofollow sponsored noopener" class="related-card">
+                    <div class="related-icon">💧</div>
+                    <p class="related-title">循環式給水器</p>
+                    <p class="related-desc">フィルターで水を常に新鮮に</p>
+                </a>
+                <a href="https://search.rakuten.co.jp/search/mall/%E3%83%9A%E3%83%83%E3%83%88%E3%82%AB%E3%83%A1%E3%83%A9/"
+                    target="_blank" rel="nofollow sponsored noopener" class="related-card">
+                    <div class="related-icon">📸</div>
+                    <p class="related-title">ペットカメラ</p>
+                    <p class="related-desc">留守中の様子をスマホで確認</p>
+                </a>
+                <a href="https://search.rakuten.co.jp/search/mall/%E7%8C%AB+%E3%83%9C%E3%82%A6%E3%83%AB+%E9%99%B6%E5%99%A8/"
+                    target="_blank" rel="nofollow sponsored noopener" class="related-card">
+                    <div class="related-icon">🍽️</div>
+                    <p class="related-title">陶器ボウル</p>
+                    <p class="related-desc">2匹目用や予備に便利</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL -->
+    <section style="padding-top: 20px;">
+        <div class="container" style="text-align: center;">
+            <p
+                style="font-family: 'Zen Maru Gothic', sans-serif; font-weight: 700; font-size: 18px; color: #1F1410; margin-bottom: 8px;">
+                お留守番中も、<br>うちの子に安心を。
+            </p>
+            <p style="font-size: 13px; color: #6B5D52; margin-bottom: 24px;">
+                セール期間は限定。気になったら早めにチェックを。
+            </p>
+            <a href="https://hb.afl.rakuten.co.jp/ichiba/533e3d59.d1ed4228.533e3d5a.4610a87f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftougen0821%2F10000011%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext"
+                target="_blank" rel="nofollow sponsored noopener" class="cta">
+                楽天市場で確認する
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>※当サイトは楽天アフィリエイトプログラムに参加しています。<br>
+            ※掲載価格・在庫・セール内容は記載時点のものです。最新情報は商品ページにてご確認ください。<br>
+            © Pet Care Picks</p>
+    </footer>
+
+    <!-- STICKY CTA -->
+    <div class="sticky-cta">
+        <div class="sticky-cta-info">
+            <p class="sticky-cta-price">¥2,530〜</p>
+            <p class="sticky-cta-label">15%OFF中</p>
+        </div>
+        <a href="https://hb.afl.rakuten.co.jp/ichiba/533e3d59.d1ed4228.533e3d5a.4610a87f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftougen0821%2F10000011%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext"
+            target="_blank" rel="nofollow sponsored noopener" class="cta">
+            楽天で見る
+        </a>
+    </div>
+
+</body>
+
+</html>
